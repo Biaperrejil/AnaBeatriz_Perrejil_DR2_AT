@@ -1,0 +1,407 @@
+/* ================================================
+   ARQUIVO CSS EXTERNO
+   Padaria Dona Farinha
+   ================================================
+
+   CORES DO PROJETO:
+   Primaria:   #5c3317  (marrom escuro)
+   Secundaria: #8b4513  (marrom medio)
+   Destaque:   #f5deb3  (trigo claro)
+   Fundo:      #fdf6ec  (creme)
+   Branco:     #ffffff
+   Texto:      #3d2b1f  (marrom muito escuro)
+   ================================================ */
+
+
+/* ------------------------------------------------
+   RESET E ESTILOS GERAIS
+   ------------------------------------------------ */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Roboto', Arial, sans-serif;
+  background-color: #fdf6ec;
+  color: #3d2b1f;
+  margin: 0;
+  padding: 0;
+  line-height: 1.7;
+}
+
+
+/* ------------------------------------------------
+   CABECALHO (header)
+   Fundo marrom escuro com linha dourada embaixo
+   Usa fonte Playfair Display para o titulo
+   ------------------------------------------------ */
+header {
+  background-color: #5c3317;
+  color: white;
+  text-align: center;
+  padding: 44px 20px;
+  border-bottom: 5px solid #f5deb3;
+}
+
+/* Titulo com fonte serif elegante */
+header h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: 2rem;
+  margin: 0;
+  letter-spacing: 1px;
+}
+
+/* Subtitulo em trigo claro */
+header p {
+  font-size: 0.88rem;
+  color: #f5deb3;
+  margin: 10px 0 0 0;
+  letter-spacing: 0.5px;
+}
+
+
+/* ------------------------------------------------
+   NAVEGACAO (nav)
+   Flexbox com ul e li para semantica correta
+   ------------------------------------------------ */
+nav {
+  background-color: #8b4513;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+/* Remove marcadores e centraliza com flexbox */
+nav ul {
+  list-style: none;
+  margin: 0;
+  padding: 0 20px;
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+nav ul li a {
+  color: white;
+  text-decoration: none;
+  font-size: 0.88rem;
+  padding: 14px 18px;
+  display: inline-block;
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+}
+
+/* Efeito hover no menu */
+nav ul li a:hover {
+  background-color: #5c3317;
+  text-decoration: none;
+}
+
+
+/* ------------------------------------------------
+   CONTEUDO PRINCIPAL (main)
+   Largura maxima centralizada com margin auto
+   ------------------------------------------------ */
+main {
+  max-width: 960px;
+  margin: 36px auto;
+  padding: 0 20px;
+}
+
+
+/* ------------------------------------------------
+   SECOES
+   Fundo branco, sombra suave, borda superior colorida
+   ------------------------------------------------ */
+section {
+  background-color: #ffffff;
+  border-radius: 10px;
+  padding: 32px;
+  margin-bottom: 24px;
+  box-shadow: 0 3px 10px rgba(92, 51, 23, 0.1);
+  border-top: 4px solid #f5deb3;
+}
+
+/* Titulo de secao com fonte serif */
+h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.5rem;
+  color: #5c3317;
+  border-bottom: 2px solid #f5deb3;
+  padding-bottom: 10px;
+  margin-top: 0;
+  margin-bottom: 20px;
+}
+
+/* Subtitulo */
+h3 {
+  font-size: 1rem;
+  color: #8b4513;
+  margin-top: 18px;
+  margin-bottom: 8px;
+}
+
+
+/* ------------------------------------------------
+   SECAO SOBRE - FLEXBOX
+   Foto redonda a esquerda, texto a direita
+   ------------------------------------------------ */
+.sobre-flex {
+  display: flex;
+  gap: 30px;
+  align-items: flex-start;
+}
+
+/* Foto redonda com borda marrom */
+.foto-perfil {
+  width: 190px;
+  height: 190px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 5px solid #8b4513;
+  flex-shrink: 0;
+  box-shadow: 0 4px 12px rgba(92, 51, 23, 0.25);
+}
+
+/* Texto ocupa o espaco restante */
+.sobre-texto {
+  flex: 1;
+}
+
+
+/* ------------------------------------------------
+   VIDEO DO YOUTUBE
+   Ocupa largura total com borda arredondada
+   ------------------------------------------------ */
+.video-container {
+  margin-top: 14px;
+  width: 100%;
+}
+
+.video-container iframe {
+  width: 100%;
+  height: 260px;
+  border: 3px solid #8b4513;
+  border-radius: 8px;
+}
+
+
+/* ------------------------------------------------
+   LISTAS (ul e ol)
+   Espacamento entre itens para boa leitura
+   ------------------------------------------------ */
+ul, ol {
+  padding-left: 20px;
+  line-height: 2;
+}
+
+ul li, ol li {
+  margin-bottom: 2px;
+}
+
+
+/* ------------------------------------------------
+   LINKS GERAIS
+   Cor marrom sem sublinhado por padrao
+   ------------------------------------------------ */
+a {
+  color: #5c3317;
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+
+/* ------------------------------------------------
+   BOTAO (.botao)
+   Fundo marrom, cantos arredondados
+   ------------------------------------------------ */
+.botao {
+  display: inline-block;
+  margin-top: 12px;
+  padding: 9px 22px;
+  background-color: #5c3317;
+  color: white;
+  border-radius: 5px;
+  font-size: 0.85rem;
+  text-decoration: none;
+  letter-spacing: 0.5px;
+}
+
+.botao:hover {
+  background-color: #8b4513;
+  text-decoration: none;
+}
+
+
+/* ------------------------------------------------
+   GALERIA DE FOTOS - CSS GRID
+   3 colunas com imagens arredondadas
+   ------------------------------------------------ */
+.galeria {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+  margin-top: 16px;
+}
+
+/* Imagens com altura fixa e borda trigo */
+.galeria img {
+  width: 100%;
+  height: 190px;
+  object-fit: cover;
+  border-radius: 8px;
+  display: block;
+  border: 2px solid #f5deb3;
+}
+
+/* Legenda em negrito abaixo da foto */
+.galeria p {
+  font-size: 0.83rem;
+  color: #5c3317;
+  margin: 8px 0 0 0;
+  text-align: center;
+  font-weight: 700;
+}
+
+
+/* ------------------------------------------------
+   CARDS DE DESTAQUES - CSS GRID
+   3 colunas com borda lateral marrom
+   ------------------------------------------------ */
+.projetos-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+}
+
+/* Card com fundo creme e borda lateral */
+article {
+  background-color: #fdf6ec;
+  border: 1px solid #e8d5b7;
+  border-left: 5px solid #8b4513;
+  border-radius: 6px;
+  padding: 18px;
+}
+
+
+/* ------------------------------------------------
+   SECAO CONTATO - FLEXBOX
+   Texto a esquerda, foto a direita
+   ------------------------------------------------ */
+.contato-flex {
+  display: flex;
+  gap: 30px;
+  align-items: flex-start;
+}
+
+/* Cada coluna ocupa metade do espaco */
+.contato-flex > div {
+  flex: 1;
+}
+
+/* Foto do contato com borda e cantos arredondados */
+.foto-contato {
+  width: 100%;
+  height: 230px;
+  object-fit: cover;
+  border-radius: 10px;
+  border: 4px solid #8b4513;
+  box-shadow: 0 4px 12px rgba(92, 51, 23, 0.2);
+}
+
+
+/* ------------------------------------------------
+   RODAPE (footer)
+   Mesmo marrom escuro do cabecalho
+   ------------------------------------------------ */
+footer {
+  background-color: #5c3317;
+  color: white;
+  text-align: center;
+  padding: 28px 20px;
+  margin-top: 10px;
+  font-size: 0.9rem;
+  border-top: 5px solid #f5deb3;
+}
+
+footer a {
+  color: #f5deb3;
+  text-decoration: none;
+}
+
+footer a:hover {
+  text-decoration: underline;
+}
+
+
+/* ================================================
+   RESPONSIVIDADE - MEDIA QUERIES
+   Ajusta o layout para telas menores
+   ================================================ */
+
+/* --- TABLET: ate 768px --- */
+@media (max-width: 768px) {
+
+  /* Sobre: empilha foto e texto verticalmente */
+  .sobre-flex {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  /* Galeria: 2 colunas no tablet */
+  .galeria {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  /* Destaques: 1 coluna no tablet */
+  .projetos-grid {
+    grid-template-columns: 1fr;
+  }
+
+  /* Contato: empilha os dois blocos */
+  .contato-flex {
+    flex-direction: column;
+  }
+}
+
+/* --- CELULAR: ate 480px --- */
+@media (max-width: 480px) {
+
+  header h1 {
+    font-size: 1.4rem;
+  }
+
+  /* Nav em linha com quebra automatica */
+  nav ul {
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+    padding: 4px;
+  }
+
+  nav ul li a {
+    font-size: 0.75rem;
+    padding: 8px 10px;
+  }
+
+  /* Galeria: 1 coluna no celular */
+  .galeria {
+    grid-template-columns: 1fr;
+  }
+
+  .foto-perfil {
+    width: 150px;
+    height: 150px;
+  }
+
+  .video-container iframe {
+    height: 200px;
+  }
+
+  section {
+    padding: 20px;
+  }
+}

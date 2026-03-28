@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8" />
+  <title>Padaria Dona Farinha</title>
+
+  <!-- Google Fonts: Playfair Display para titulos e Roboto para texto -->
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Roboto:wght@400;700&display=swap" />
+
+  <!-- Arquivo CSS externo com todos os estilos -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+  <!-- ==============================
+    CABECALHO (header)
+    Exibe o nome e descricao da padaria
+  ================================= -->
+  <header>
+    <h1>🍞 Padaria Dona Farinha</h1>
+    <p>Paes e doces artesanais — Sao Paulo, SP — Aberto de seg a sab, das 6h as 20h</p>
+  </header>
+
+  <!-- ==============================
+    NAVEGACAO (nav)
+    Menu com links para cada secao
+    Usa lista nao ordenada para semantica correta
+  ================================= -->
+  <nav>
+    <ul>
+      <li><a href="#sobre">Sobre</a></li>
+      <li><a href="#paes">Paes</a></li>
+      <li><a href="#doces">Doces</a></li>
+      <li><a href="#destaques">Destaques</a></li>
+      <li><a href="#servicos">Servicos</a></li>
+      <li><a href="#contato">Contato</a></li>
+    </ul>
+  </nav>
+
+  <!-- ==============================
+    CONTEUDO PRINCIPAL (main)
+    Agrupa todas as secoes da pagina
+  ================================= -->
+  <main>
+
+    <!-- ==============================
+      SECAO: SOBRE
+      Flexbox: foto redonda + texto lado a lado
+    ================================= -->
+    <section id="sobre">
+      <h2>Sobre Nos</h2>
+
+      <div class="sobre-flex">
+
+        <!-- Foto de paes artesanais frescos -->
+        <img
+          src="https://images.unsplash.com/photo-1509440159596-0249088772ff?w=400&h=400&fit=crop"
+          alt="Paes artesanais frescos saindo do forno"
+          class="foto-perfil"
+        />
+
+        <div class="sobre-texto">
+          <p>Fundada em 2010, a Padaria Dona Farinha nasceu do amor pela panificacao artesanal. Usamos ingredientes selecionados e receitas tradicionais para trazer o sabor de casa na sua mesa todos os dias.</p>
+          <p>Nossa equipe de padeiros trabalha desde as 3h da manha para garantir que tudo saia fresquinho quando voce chegar.</p>
+
+          <!-- Lista nao ordenada: especialidades da padaria -->
+          <h3>Nossas Especialidades</h3>
+          <ul>
+            <li>Paes artesanais de fermentacao natural</li>
+            <li>Bolos e tortas decoradas</li>
+            <li>Croissants e folhados</li>
+            <li>Cafe da manha completo</li>
+          </ul>
+
+          <!-- Video do YouTube sobre padaria artesanal -->
+          <h3>Veja como fazemos nossos paes</h3>
+          <div class="video-container">
+            <iframe
+              src="https://www.youtube.com/embed/bHBCGQGnPHo"
+              title="Padaria artesanal - processo de fabricacao do pao"
+              frameborder="0"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+              allowfullscreen>
+            </iframe>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ==============================
+      SECAO: PAES (Categoria 1)
+      CSS Grid de 3 colunas
+    ================================= -->
+    <section id="paes">
+      <h2>Nossos Paes</h2>
+      <p>Feitos com fermentacao natural e assados no forno a lenha.</p>
+
+      <div class="galeria">
+
+        <article>
+          <img src="https://images.unsplash.com/photo-1586444248902-2f64eddc13df?w=400&h=300&fit=crop" alt="Pao de fermentacao natural com casca crocante" />
+          <p>Pao de Fermentacao Natural</p>
+        </article>
+
+        <article>
+          <img src="https://images.unsplash.com/photo-1598373182133-52452f7691ef?w=400&h=300&fit=crop" alt="Pao integral com sementes variadas" />
+          <p>Pao Integral com Sementes</p>
+        </article>
+
+        <article>
+          <img src="https://images.unsplash.com/photo-1558961363-fa8fdf82db35?w=400&h=300&fit=crop" alt="Pao de queijo mineiro tradicional" />
+          <p>Pao de Queijo Mineiro</p>
+        </article>
+
+        <!-- Baguete: usando imagem do Unsplash que funciona -->
+        <article>
+          <img src="https://images.unsplash.com/photo-1568471173242-461f0a730452?w=400&h=300&fit=crop" alt="Baguete francesa crocante" />
+          <p>Baguete Francesa</p>
+        </article>
+
+        <article>
+          <img src="https://images.unsplash.com/photo-1509440159596-0249088772ff?w=400&h=300&fit=crop" alt="Pao de centeio rustico" />
+          <p>Pao de Centeio</p>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- ==============================
+      SECAO: DOCES (Categoria 2)
+      CSS Grid de 3 colunas
+    ================================= -->
+    <section id="doces">
+      <h2>Doces e Bolos</h2>
+      <p>Receitas da vovo com um toque especial.</p>
+
+      <div class="galeria">
+
+        <article>
+          <img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?w=400&h=300&fit=crop" alt="Bolo de chocolate com cobertura de ganache" />
+          <p>Bolo de Chocolate</p>
+        </article>
+
+        <article>
+          <img src="https://images.unsplash.com/photo-1555507036-ab1f4038808a?w=400&h=300&fit=crop" alt="Croissant folhado com manteiga" />
+          <p>Croissant de Manteiga</p>
+        </article>
+
+        <article>
+          <img src="https://images.unsplash.com/photo-1464349095431-e9a21285b5f3?w=400&h=300&fit=crop" alt="Torta de morango com chantilly" />
+          <p>Torta de Morango</p>
+        </article>
+
+        <article>
+          <img src="https://images.unsplash.com/photo-1612203985729-70726954388c?w=400&h=300&fit=crop" alt="Donuts coloridos com cobertura" />
+          <p>Donuts Artesanais</p>
+        </article>
+
+        <article>
+          <img src="https://images.unsplash.com/photo-1488477181946-6428a0291777?w=400&h=300&fit=crop" alt="Sonho recheado com creme" />
+          <p>Sonho de Creme</p>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- ==============================
+      SECAO: DESTAQUES
+      CSS Grid com 3 cards
+    ================================= -->
+    <section id="destaques">
+      <h2>Destaques da Semana</h2>
+
+      <div class="projetos-grid">
+
+        <article>
+          <h3>☕ Kit Cafe da Manha</h3>
+          <p>Pao artesanal, manteiga, geleia e suco. Perfeito para comecar o dia com sabor e qualidade.</p>
+          <a href="#" class="botao">Ver mais</a>
+        </article>
+
+        <article>
+          <h3>🎂 Encomenda de Bolos</h3>
+          <p>Bolos decorados para aniversarios, casamentos e eventos. Feitos sob encomenda com ate 3 dias de antecedencia.</p>
+          <a href="#" class="botao">Encomendar</a>
+        </article>
+
+        <article>
+          <h3>📦 Assinatura Semanal</h3>
+          <p>Receba paes frescos na sua porta toda semana. Entregamos de segunda a sabado na regiao central.</p>
+          <a href="#" class="botao">Assinar</a>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- ==============================
+      SECAO: SERVICOS
+      Lista ordenada dos servicos
+    ================================= -->
+    <section id="servicos">
+      <h2>Servicos Oferecidos</h2>
+
+      <!-- Lista ordenada -->
+      <ol>
+        <li>Venda no balcao de segunda a sabado, das 6h as 20h</li>
+        <li>Encomenda de bolos e tortas decoradas</li>
+        <li>Assinatura semanal de paes artesanais</li>
+        <li>Cafe da manha completo no local</li>
+        <li>Entrega em domicilio na regiao</li>
+        <li>Cursos de panificacao artesanal aos sabados</li>
+      </ol>
+    </section>
+
+    <!-- ==============================
+      SECAO: CONTATO
+      Flexbox: dados + foto lado a lado
+    ================================= -->
+    <section id="contato">
+      <h2>Contato</h2>
+
+      <div class="contato-flex">
+
+        <!-- Coluna esquerda: informacoes de contato -->
+        <div>
+          <p>Venha nos visitar ou entre em contato:</p>
+          <ul>
+            <li>Email: <a href="/cdn-cgi/l/email-protection#2f4c40415b4e5b406f5f4e4b4e5d464e4b40414e494e5d4641474e014c4042014d5d"><span class="__cf_email__" data-cfemail="14777b7a6075607b5464757075667d75707b7a757275667d7a7c753a777b793a7666">[email&#160;protected]</span></a></li>
+            <li>Telefone: <a href="tel:+551133334444">(11) 3333-4444</a></li>
+            <li>Instagram: <a href="https://instagram.com" target="_blank">@padariadonafarinha</a></li>
+            <li>Endereco: Rua das Flores, 123 - Vila Madalena, SP</li>
+          </ul>
+        </div>
+
+        <!-- Coluna direita: foto do interior da padaria -->
+        <div>
+          <img
+            src="https://images.unsplash.com/photo-1517433670267-08bbd4be890f?w=400&h=300&fit=crop"
+            alt="Interior aconchegante da padaria com prateleiras de pao"
+            class="foto-contato"
+          />
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ==============================
+    RODAPE (footer)
+  ================================= -->
+  <f
